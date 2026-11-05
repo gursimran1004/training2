@@ -1,0 +1,20 @@
+
+Day 14 – Project Testing, Revision and Conclusion
+
+
+Work Done:
+
+On the final day of training, I revised all the important concepts of MERN Stack development. The trainer explained the complete workflow of a full-stack web application, from designing the frontend to storing information in the database.
+
+Topics covered:
+- Revision of HTML, CSS and JavaScript.
+- Revision of React.js components and Hooks.
+- Revision of Node.js and Express.js.
+- Revision of MongoDB and Mongoose.
+- Testing frontend and backend functionality.
+- Checking API responses.
+- Identifying and fixing basic errors.
+- Understanding the complete MERN Stack workflow.
+I tested the basic functionality of the application and learned the importance of debugging and testing in web development.
+ technologies.
+

@@ -1,0 +1,12 @@
+Objective: To understand the basics of web development and the MERN Stack technology.
+
+Work Done:
+
+On the first day of training, I learned about the fundamentals of web development. The trainer explained the difference between frontend and backend development. Frontend development is used to create the visible part of a website, while backend development manages server-side operations and database connectivity.
+
+I was introduced to the MERN Stack, which is a combination of four technologies:
+1. MongoDB – Used to store data in a database.
+2. Express.js – Used to create backend applications and APIs.
+3. React.js – Used to develop interactive user interfaces.
+4. Node.js – Used to run JavaScript on the server side.
+I also learned how these four technologies work together to develop a complete web application.

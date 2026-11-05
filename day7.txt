@@ -1,0 +1,20 @@
+
+Day 7 – React Components, Props and State
+
+
+Work Done:
+
+On the seventh day, I learned about components in React. Components are reusable parts of a webpage that help in organizing the application into smaller sections. The trainer explained how components make the code easier to manage and maintain.
+
+Topics covered:
+- Functional components.
+- Creating and importing components.
+- Reusable components.
+- Introduction to Props.
+- Passing data between components.
+- Introduction to State.
+- Difference between props and state.
+I practiced creating different components such as Header, Footer and Home Page. I also learned how to pass information from one component to another using props.
+
+Learning Outcome: I learned how to create reusable components and manage data in React applications.
+

@@ -1,0 +1,17 @@
+Day 12 – MongoDB Connection and Mongoose
+
+Work Done:
+
+On the twelfth day, I learned how to connect the MongoDB database with a backend application using Node.js. The trainer introduced Mongoose, which is an Object Data Modeling (ODM) library used to interact with MongoDB.
+
+Topics covered:
+- Introduction to Mongoose.
+- Connecting MongoDB with Node.js.
+- Creating database schemas.
+- Creating models.
+- Inserting data into the database.
+- Retrieving records from MongoDB.
+- Updating and deleting records.
+- Understanding CRUD operations.
+I practiced creating a database connection and learned how to store and retrieve user information from MongoDB through the backend.
+

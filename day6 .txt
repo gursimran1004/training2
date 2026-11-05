@@ -1,0 +1,17 @@
+Day 6 – Introduction to React.js
+
+Work Done:
+
+On the sixth day, I learned about React.js, which is a JavaScript library used for building interactive user interfaces. The trainer explained the advantages of React.js and how it helps developers create reusable components.
+
+Topics covered:
+- Introduction to React.js.
+- Features and advantages of React.
+- Installation of Node.js and npm.
+- Creating a React application.
+- Understanding project folder structure.
+- Introduction to JSX (JavaScript XML).
+- Working with React components.
+I also practiced creating a basic React application and learned how to display content using JSX and components.
+
+L

@@ -1,0 +1,15 @@
+Day 3 – Introduction to CSS
+
+Work Done:
+
+On the third day, I learned about CSS (Cascading Style Sheets). CSS is used to improve the appearance and layout of webpages. It helps in adding colors, backgrounds, fonts, spacing and borders.
+
+Topics covered:
+- Introduction to CSS.
+- Inline, Internal and External CSS.
+- CSS selectors and properties.
+- Background colors and images.
+- Font size, style and color.
+- Margin, padding and borders.
+- Basic webpage layout.
+I practiced applying different CSS properties to an HTML webpage. I also designed a simple webpage with proper colors, spacing and text formatting.

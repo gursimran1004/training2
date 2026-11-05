@@ -1,0 +1,20 @@
+
+Day 9 – Introduction to Node.js
+
+Work Done:
+
+On the ninth day, I learned about Node.js, which is a JavaScript runtime environment used to execute JavaScript outside the browser. The trainer explained how Node.js helps in developing server-side applications.
+
+Topics covered:
+- Introduction to Node.js.
+- Features and advantages of Node.js.
+- Installation and setup of Node.js.
+- Introduction to npm.
+- Understanding modules.
+- Importing and exporting modules.
+- Creating a basic Node.js application.
+- Running JavaScript files using the terminal.
+I practiced executing JavaScript programs using Node.js and learned how to install packages through npm.
+
+d how to execute server-side JavaScript programs.
+

@@ -1,0 +1,18 @@
+Day 8 – React Hooks and Event Handling
+
+
+Work Done:
+
+On the eighth day, I learned about React Hooks, which are used to manage state and other React features inside functional components. The trainer explained the importance of Hooks in developing dynamic applications.
+
+Topics covered:
+- Introduction to React Hooks.
+- useState Hook.
+- useEffect Hook.
+- Event handling in React.
+- Handling button click events.
+- Managing form inputs.
+- Conditional rendering.
+- Basic form validation.
+I practiced using the useState Hook to update values dynamically. I also created a simple form and handled user input using React.
+
